@@ -38,6 +38,7 @@ def main():
     target = destination()
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(entry, encoding="utf-8", newline="")
+    target.chmod(0o644)
     print(entry)
     return 0
 
